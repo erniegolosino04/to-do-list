@@ -42,10 +42,10 @@ function render() {
     listcontainer.replaceChildren(...tasks.map(task => {
         const li = document.createElement('li');
         li.dataset.id = task.id;
-        li.classList.toogle('checked', task.done);
+        li.classList.toggle('checked', task.done);
 
-        const toogle = makeButton('toggle', task.text, 'toggle');
-        toogle.setAttribute('aria-pressed', task.done);
+        const toggle = makeButton('toggle', task.text, 'toggle');
+        toggle.setAttribute('aria-pressed', task.done);
 
         const remove = makeButton('delete','\u00d7', 'delete');
         remove.setAttribute('aria-label', `Delete task: ${task.text}`);
@@ -57,7 +57,7 @@ function render() {
 
 form.addEventListener('submit', event => {
     event.preventDefault();
-    const text = inputbox.ariaValueMax.trim();
+    const text = inputbox.value.trim();
     if (text === '') {
         alert('Write a task first!');
     } else {
@@ -82,7 +82,7 @@ listcontainer.addEventListener('click', event => {
     const { action } = button.dataset;
 
     if (action === 'toggle') {
-        const task = task.find(t => t.id === id);
+        const task = tasks.find(t => t.id === id);
         task.done = !task.done
     } else {
         tasks = tasks.filter(t => t.id !== id);
@@ -91,8 +91,8 @@ listcontainer.addEventListener('click', event => {
     saveTasks();
     render();
 
-    if (action == 'toogle') {
-        listcontainer.querySelector(`li[data-id="${id}"] .toogle`).focus();
+    if (action == 'toggle') {
+        listcontainer.querySelector(`li[data-id="${id}"] .toggle`).focus();
     } else {
         inputbox.focus();
     }

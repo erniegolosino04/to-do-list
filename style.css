@@ -101,12 +101,12 @@ ul li {
     border-radius: 50%;
 }
 
-li.checked .toogle {
+li.checked .toggle {
     color: #555;
     text-decoration: line-through;
 }
 
-li.checked .toogle::before {
+li.checked .toggle::before {
     background-image: url(checked.png);
 }
 
