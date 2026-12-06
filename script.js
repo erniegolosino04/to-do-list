@@ -50,7 +50,7 @@ function render() {
         const remove = makeButton('delete','\u00d7', 'delete');
         remove.setAttribute('aria-label', `Delete task: ${task.text}`);
 
-        li.append(toogle, remove);
+        li.append(toggle, remove);
         return li;
     }));
 }
