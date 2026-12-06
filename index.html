@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="preconnect" href="https://fonts.goggleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.goggleapis.com/css2?family=Poppins:wght@400;600&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="todoapp">
+            <h1>To-Do List <img src="icon.png"></h1>
+            <form class="row" id="taskform">
+                <input type="text" id="inputbox" placeholder="Add task..." aria-label="New task" autocomplete="off">
+                <button type="submit" class="add">Add &plus;</button>
+            </form>
+            <ul id="listcontainer"></ul>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

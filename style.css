@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+.container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #153677, #4e086f);
+    padding: 10px;
+}
+
+.todoapp {
+    max-width: 540px;
+    background: #fff;
+    margin: 100px auto 20px;
+    padding: 40px 30px 70px;
+    border-radius: 10px;
+}
+
+.todoapp h1 {
+    color: #002765;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.todoapp h1 img {
+    width: 30px;
+    margin-left: 10px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    background: #edeef0;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    background: transparent;
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.add {
+    padding: 16px 28px;
+    background: #c9301c;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 30px;
+}
+
+.row:focus-within, button:focus-visible {
+    outline: 3px solid #1d5fd1;
+    outline-offset: 2px;
+}
+
+input:focus {
+    outline: none;
+}
+
+ul li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.toggle {
+    flex: 1;
+    min-width: 0;
+    position: relative;
+    padding: 12px 8px 12px 50px;
+    font-size: 17px;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.toggle::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 8px;
+    width: 28px;
+    height: 28px;
+    transform: translateY(-50%);
+    background: url(unchecked.png) center / cover;
+    border-radius: 50%;
+}
+
+li.checked .toogle {
+    color: #555;
+    text-decoration: line-through;
+}
+
+li.checked .toogle::before {
+    background-image: url(checked.png);
+}
+
+.delete {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    font-size: 22px;
+    color: #555;
+    border-radius: 50%;
+}
+
+.delete:hover {
+    background: #edeef0;
+}
